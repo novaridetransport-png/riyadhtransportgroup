@@ -28,7 +28,7 @@ const corridor: Record<string, { road: string; rail?: string; drive?: string }> 
   Kuwait: { road: "Al Khafji–Nuwaiseeb on the coast, or Al Ruqi–Salmi inland" },
   Muscat: { road: "The Rub al Khali crossing near Ibri, or through the UAE" },
 };
-const between: Record<string, { road: string; rail?: string }> = {
+const between: Record<string, { road: string; rail?: string; drive?: string }> = {
   "Jeddah-Makkah": { road: "Highway 40 between Jeddah and Makkah", rail: "Haramain High Speed Railway; Makkah station is in Ar Rusayfah" },
   "Makkah-Madinah": { road: "The expressway between the two holy cities", rail: "Haramain High Speed Railway links both cities" },
   "Jeddah-Madinah": { road: "The expressway north to Madinah", rail: "Haramain High Speed Railway, including a station at Jeddah airport" },
@@ -48,7 +48,7 @@ export function quickFacts(route: RouteInfo, prices?: Fare[]): [string, string][
   const facts: [string, string][] = [["Service", "Private car for your party only, door to door"]];
   if (prices?.length) facts.push(["Fares", `From ${sar(Math.min(...prices.map((p) => p.from)))} one-way for the whole vehicle`]);
   if (info) facts.push([crossesBorder ? "Border crossing" : "Road", info.road]);
-  if (info && "drive" in info && info.drive) facts.push(["Distance and time", info.drive]);
+  if (info?.drive) facts.push(["Distance and time", info.drive]);
   if (info?.rail) facts.push(["Rail alternative", info.rail]);
   if (crossesBorder) facts.push(["Documents", route.toCountry === "Saudi Arabia" ? "Valid travel documents and Saudi entry permission; check Absher Travel for Visitors" : "Valid travel documents and entry permission for every passenger"]);
   if (holy) facts.push(["Makkah access", "Only Muslims may enter the Sacred Area; seasonal restrictions apply"]);
