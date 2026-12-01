@@ -5,7 +5,7 @@ const holyCities = note("Who may enter Makkah", "Only Muslims may enter the Sacr
 /** Routes that start and end outside Riyadh. Owner confirmed coverage on 28 November 2026. */
 export const saudiCorridors = {
   "/saudi-arabia/jeddah-to-makkah/": {
-    title: "Jeddah to Makkah Private Transfer | Airport, Hotel or Home",
+    title: "Jeddah to Makkah (Mecca) Private Transfer | Airport or Hotel",
     description: "Private car from Jeddah airport, a hotel or a home to your Makkah hotel, for Umrah and family visits. Request a quote with your flight or address.",
     h1: "Jeddah to Makkah private transfer",
     intro: [
@@ -54,7 +54,7 @@ export const saudiCorridors = {
   },
 
   "/saudi-arabia/makkah-to-jeddah/": {
-    title: "Makkah to Jeddah Private Car | To the Airport or City",
+    title: "Makkah (Mecca) to Jeddah Private Car | Airport or City",
     description: "Private car from your Makkah hotel to King Abdulaziz International Airport or any Jeddah address, timed around your flight. Request a quote.",
     h1: "Makkah to Jeddah by private car",
     intro: [
@@ -102,7 +102,7 @@ export const saudiCorridors = {
   },
 
   "/saudi-arabia/makkah-to-madinah/": {
-    title: "Makkah to Madinah Private Transfer | Hotel to Hotel",
+    title: "Makkah to Madinah (Mecca to Medina) Private Transfer",
     description: "Private car from your Makkah hotel to your Madinah hotel after Umrah, with stops on request and space for luggage and Zamzam. Request a quote.",
     h1: "Makkah to Madinah, hotel to hotel",
     intro: [
@@ -149,7 +149,7 @@ export const saudiCorridors = {
   },
 
   "/saudi-arabia/madinah-to-makkah/": {
-    title: "Madinah to Makkah Private Transfer | For Umrah",
+    title: "Madinah to Makkah (Medina to Mecca) for Umrah",
     description: "Private car from your Madinah hotel to Makkah for Umrah, with time at the Miqat on request. Hotel to hotel, for Muslim passengers. Request a quote.",
     h1: "Madinah to Makkah for Umrah",
     intro: [
@@ -193,7 +193,7 @@ export const saudiCorridors = {
   },
 
   "/saudi-arabia/jeddah-to-madinah/": {
-    title: "Jeddah to Madinah Private Transfer | Airport or City",
+    title: "Jeddah to Madinah (Medina) Private Transfer | Airport or City",
     description: "Private car from Jeddah airport or any Jeddah address to your Madinah hotel. Space for luggage, stops on request. Request a quote.",
     h1: "Jeddah to Madinah by private car",
     intro: [
@@ -237,7 +237,7 @@ export const saudiCorridors = {
   },
 
   "/saudi-arabia/madinah-to-jeddah/": {
-    title: "Madinah to Jeddah Private Car | Airport and City Drop-off",
+    title: "Madinah (Medina) to Jeddah Private Car | Airport and City",
     description: "Private car from your Madinah hotel to King Abdulaziz International Airport or any Jeddah address. Timed around your flight. Request a quote.",
     h1: "Madinah to Jeddah by private car",
     intro: [
@@ -340,14 +340,14 @@ export const internationalCorridors = {
     ],
     opposite: "Going the other way?",
     blocks: [
-      points("Pickups in Bahrain", [
-        ["Hotels", "Manama, Seef, Juffair and Amwaj: give the entrance and checkout time."],
-        ["Homes", "Building, road and block numbers, as used locally."],
-        ["Bahrain International Airport", "Share your flight, and check you can enter Bahrain before leaving it."],
+      points("Who makes this trip", [
+        ["Weekend visitors", "Back to a home or compound in Khobar or Dammam before the working week."],
+        ["Flyers using DMM", "A Bahrain stay ending with a flight from King Fahd International."],
+        ["Business travellers", "Meetings in Dhahran or the industrial areas after a night in Manama."],
       ]),
-      prose("Entering Saudi Arabia",
-        "Saudi Arabia launched Absher Travel for Visitors for land arrivals on 26 October 2026. The Saudi Press Agency reported that it becomes mandatory six months after launch, so check the Ministry of Interior's announcement for the effective date.",
-        "Alcohol, pork products and other prohibited goods must not be carried. Each passenger answers for their own luggage."),
+      prose("At the Saudi border",
+        "Each passenger is checked on entering Saudi Arabia. Visitors should check Absher Travel for Visitors, launched for land arrivals on 26 October 2026, and the Ministry of Interior's announcement of when it becomes mandatory.",
+        "We collect from hotels and homes across Bahrain: give the hotel name, or the building, road and block for a private address."),
       points("Drop-offs in the Eastern Province", [
         ["Khobar", "The first city after the causeway: hotels, compounds and offices."],
         ["Dhahran", "Campus and compound gates."],

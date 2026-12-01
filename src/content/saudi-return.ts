@@ -141,7 +141,7 @@ export const saudiReturn = {
   },
 
   "/saudi-arabia/buraydah-to-riyadh/": {
-    title: "Buraydah to Riyadh Private Car | Business & Medical Trips",
+    title: "Buraydah (Buraidah) to Riyadh Private Car | Day Trips",
     description: "Private car from Buraydah to Riyadh for business days, medical visits and flights, with same-day return on request, subject to confirmation.",
     h1: "Buraydah to Riyadh, there and back in a day",
     intro: [
@@ -282,7 +282,7 @@ export const saudiReturn = {
   },
 
   "/saudi-arabia/makkah-to-riyadh/": {
-    title: "Makkah to Riyadh After Umrah | Private Transfer",
+    title: "Makkah (Mecca) to Riyadh After Umrah | Private Car",
     description: "Travel home from Makkah to Riyadh in a private vehicle after Umrah: hotel collection, Zamzam and luggage space, unhurried stops.",
     h1: "Makkah to Riyadh after Umrah",
     intro: [
@@ -331,7 +331,7 @@ export const saudiReturn = {
   },
 
   "/saudi-arabia/madinah-to-riyadh/": {
-    title: "Madinah to Riyadh Private Car | Hotel to Home",
+    title: "Madinah (Medina) to Riyadh Private Car | Hotel to Home",
     description: "Private car from your Madinah hotel to your Riyadh home, travelling by Qassim with stops on request, subject to confirmation.",
     h1: "Madinah to Riyadh, hotel to home",
     intro: [

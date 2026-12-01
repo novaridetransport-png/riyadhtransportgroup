@@ -152,7 +152,7 @@ export const saudiOutbound = {
   },
 
   "/saudi-arabia/riyadh-to-buraydah/": {
-    title: "Riyadh to Buraydah Car Transfer | Private & Direct",
+    title: "Riyadh to Buraydah (Buraidah) Private Car Transfer",
     description: "Direct private car from Riyadh to Buraydah: date market, hospitals, university and city neighbourhoods. Tell us your address for a quote.",
     h1: "Riyadh to Buraydah, direct to your address",
     intro: [
@@ -295,7 +295,7 @@ export const saudiOutbound = {
   },
 
   "/saudi-arabia/riyadh-to-makkah/": {
-    title: "Riyadh to Makkah Transfer for Umrah | Private Vehicle",
+    title: "Riyadh to Makkah (Mecca) Private Transfer for Umrah",
     description: "Private transfer from Riyadh to Makkah for Umrah and family visits, for eligible passengers, subject to current Saudi regulations and driver and partner confirmation.",
     h1: "Riyadh to Makkah private transfer",
     intro: [
@@ -341,7 +341,7 @@ export const saudiOutbound = {
   },
 
   "/saudi-arabia/riyadh-to-madinah/": {
-    title: "Riyadh to Madinah Private Transfer | Via Qassim",
+    title: "Riyadh to Madinah (Medina) Private Transfer",
     description: "Private long-distance transfer from Riyadh to Madinah through Qassim, with stops and drop-off subject to access rules and confirmation.",
     h1: "Riyadh to Madinah private transfer",
     intro: [

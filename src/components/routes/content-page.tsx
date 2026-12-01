@@ -8,6 +8,7 @@ import { WhatsAppButton } from "@/components/ui/whatsapp-button";
 import { placeSuggestions } from "@/config/routes";
 import { getPage, isPublished, linkFor, returnPath, type PagePath } from "@/config/urls";
 import { vehicles } from "@/config/vehicles";
+import { quickFacts } from "@/content/quick-facts";
 import type { Block, PageContent } from "@/content/types";
 import { JsonLd, serviceLd } from "@/lib/seo/jsonld";
 import { cn } from "@/lib/utils/cn";
@@ -97,6 +98,22 @@ export function ContentPage({ path, content, opposite, children }: { path: PageP
           </div>
         </div>
       </section>
+
+      {route && (
+        <section aria-labelledby="facts-h" className="border-b border-line py-10 lg:py-12">
+          <div className="shell">
+            <h2 id="facts-h" className="text-2xl">{getPage(path).label}: quick facts</h2>
+            <dl className="mt-6 grid gap-x-10 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
+              {quickFacts(route).map(([k, v]) => (
+                <div key={k} className="border-l-2 border-gold pl-4">
+                  <dt className="text-sm font-semibold text-muted">{k}</dt>
+                  <dd className="mt-1 font-medium text-navy">{v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+      )}
 
       {children}
 
