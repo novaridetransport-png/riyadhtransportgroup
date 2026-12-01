@@ -45,8 +45,8 @@ export const saudiReturn = {
   },
 
   "/saudi-arabia/khobar-to-riyadh/": {
-    title: "Khobar to Riyadh Private Transfer | Also from Dhahran",
-    description: "Private transfers to Riyadh from Khobar, Dhahran, Aziziyah and Half Moon Bay. Choose your departure and travel without sharing.",
+    title: "Al Khobar to Riyadh Private Car from SAR 550 | Also Dhahran",
+    description: "Private car to Riyadh from Al Khobar, Dhahran or Half Moon Bay: sedan from SAR 550, SUV or Staria SAR 750, GMC SAR 1,050. About 420 km, around 4 hours.",
     h1: "Khobar to Riyadh private transfer",
     intro: [
       "Saturday checkout, a Sunday-morning start in the capital and a car full of sandy towels: Khobar returns have a pattern.",
@@ -79,6 +79,7 @@ export const saudiReturn = {
         ["Confirm the quote", "Vehicle and fare in one message."]),
     ],
     faqs: [
+      ["How long is the drive from Khobar to Riyadh?", "About 420 km, usually around 4 to 4½ hours, longer at the end of weekends and holidays."],
       ["Can I book the return when I book the outward trip?", "You can select Return. Available on request and subject to driver and partner confirmation."],
       ["Can two families split one van?", "If you book together as one party, yes. We do not combine strangers."],
       ["Can I be dropped at Riyadh airport?", "Yes. Give your flight time so the drop-off allows for traffic and check-in."],

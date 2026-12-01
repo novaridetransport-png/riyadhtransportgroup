@@ -5,7 +5,7 @@ export interface Fare { vehicle: string; example: string; from: number }
 
 /**
  * Starting fares confirmed by the owner. Add a route only when the owner gives its prices.
- * Riyadh to Dammam confirmed 1 December 2026; the owner confirmed the same fares for Dammam to Riyadh.
+ * Riyadh to Dammam confirmed 1 December 2026, the same both ways. Khobar is SAR 50 more per vehicle, both ways.
  */
 const riyadhDammam: Fare[] = [
     { vehicle: "Sedan", example: "Standard sedan", from: 500 },
@@ -14,9 +14,13 @@ const riyadhDammam: Fare[] = [
     { vehicle: "GMC SUV", example: "GMC full-size SUV", from: 1000 },
 ];
 
+const riyadhKhobar: Fare[] = riyadhDammam.map((f) => ({ ...f, from: f.from + 50 }));
+
 export const fares: Partial<Record<PagePath, Fare[]>> = {
   "/saudi-arabia/riyadh-to-dammam/": riyadhDammam,
   "/saudi-arabia/dammam-to-riyadh/": riyadhDammam,
+  "/saudi-arabia/riyadh-to-khobar/": riyadhKhobar,
+  "/saudi-arabia/khobar-to-riyadh/": riyadhKhobar,
 };
 
 export const sar = (n: number) => `SAR ${n.toLocaleString("en-US")}`;

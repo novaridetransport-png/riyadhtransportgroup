@@ -58,8 +58,8 @@ export const saudiOutbound = {
   },
 
   "/saudi-arabia/riyadh-to-khobar/": {
-    title: "Riyadh to Khobar Car with Driver | Private Transfer",
-    description: "Travel from Riyadh to Al Khobar by private car: corniche hotels, Dhahran offices, Half Moon Bay or on towards Bahrain. Request a quote.",
+    title: "Riyadh to Al Khobar Private Car from SAR 550 | About 4 Hours",
+    description: "Private car from Riyadh to Al Khobar: sedan from SAR 550, SUV or Staria van SAR 750, GMC SAR 1,050. About 420 km, around 4 hours. Call or WhatsApp +966 57 420 5462.",
     h1: "Riyadh to Khobar by private car",
     intro: [
       "Khobar is where Riyadh goes for the sea: corniche hotels, weekend flats, Half Moon Bay. It is also the doorstep of Dhahran's energy campuses and of the causeway to Bahrain.",
@@ -74,7 +74,7 @@ export const saudiOutbound = {
         ["The family visit", "Residential compounds often need the guest and the vehicle registered. Share the driver's details with security once you have them."],
       ]),
       prose("Getting there",
-        "The drive uses the expressway towards Dammam, then turns south into Khobar for the final stretch. That last part runs through a joined-up urban area, so evening traffic along the corniche can matter more than anything on the open road.",
+        "The drive is about 420 km and usually takes around 4 to 4½ hours. It uses the expressway towards Dammam, then turns south into Khobar for the final stretch. That last part runs through a joined-up urban area, so evening traffic along the corniche can matter more than anything on the open road.",
         "Half Moon Bay and Aziziyah are south of the centre. Name the resort, not just “Khobar”, so the driver stays on the right road."),
       vehicleOptions("Choosing a vehicle", "Beach bags, pushchairs and sports gear fill a boot faster than suitcases do.", {
         sedan: "Couples and solo business travellers.",
@@ -95,6 +95,9 @@ export const saudiOutbound = {
         ["Arrive", "At the entrance you named."]),
     ],
     faqs: [
+      ["How far is Khobar from Riyadh by car?", "About 420 km, depending on where you start in Riyadh and where you stop in Khobar."],
+      ["How many hours is it from Riyadh to Khobar?", "Usually around 4 to 4½ hours of driving. Allow more at weekends, on holidays and if you plan stops."],
+      ["How much is a private car from Riyadh to Khobar?", "From SAR 550 for a sedan, SAR 750 for a mid-size SUV or Hyundai Staria van, and SAR 1,050 for a GMC SUV. The fare is for the whole vehicle, one way, and is confirmed before you book."],
       ["Is Khobar the same as Dammam for booking purposes?", "They are neighbouring cities, but give the right one. A Khobar corniche hotel and a Dammam port gate are different drop-offs."],
       ["Can I break the trip in Khobar and continue to Bahrain later?", "Yes, as two bookings or one with an overnight gap. The onward leg crosses a border, so it needs its own documents and planning."],
       ["Which day is hardest to book?", "Weekends and public holidays may be harder to arrange, so inquire early. Inquire early for those."],

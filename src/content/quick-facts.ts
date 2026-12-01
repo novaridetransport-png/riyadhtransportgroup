@@ -14,7 +14,7 @@ const otherNames: Record<string, string> = {
 /** Road, crossing or alternative for the part of the journey outside Riyadh. */
 const corridor: Record<string, { road: string; rail?: string; drive?: string }> = {
   Dammam: { road: "Riyadh–Dammam Expressway (Highway 40)", rail: "Passenger trains also run between Riyadh and Dammam", drive: "About 400 km; usually around 4 hours, depending on traffic and stops" },
-  Khobar: { road: "Riyadh–Dammam Expressway, then south into Khobar" },
+  Khobar: { road: "Riyadh–Dammam Expressway, then south into Khobar", drive: "About 420 km; usually around 4 to 4½ hours, depending on traffic and stops" },
   Qassim: { road: "Highway 65 north-west via Al Majma'ah", rail: "The northern railway has a Qassim station" },
   Buraydah: { road: "Highway 65, joining Highway 60 into Buraydah", rail: "The northern railway has a Qassim station" },
   Unaizah: { road: "Highway 65 to Qassim, then south to Unaizah" },
