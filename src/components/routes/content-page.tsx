@@ -8,6 +8,7 @@ import { WhatsAppButton } from "@/components/ui/whatsapp-button";
 import { placeSuggestions } from "@/config/routes";
 import { getPage, isPublished, linkFor, returnPath, type PagePath } from "@/config/urls";
 import { vehicles } from "@/config/vehicles";
+import { fares, sar } from "@/content/prices";
 import { quickFacts } from "@/content/quick-facts";
 import type { Block, PageContent } from "@/content/types";
 import { JsonLd, serviceLd } from "@/lib/seo/jsonld";
@@ -76,6 +77,7 @@ export function ContentPage({ path, content, opposite, children }: { path: PageP
   const route = getPage(path).route;
   const reverse = route ? returnPath(path) : null;
   const links = content.links.filter(([p]) => linkFor(p));
+  const prices = fares[path];
   return (
     <>
       <section className="on-dark bg-navy text-white">
@@ -84,6 +86,7 @@ export function ContentPage({ path, content, opposite, children }: { path: PageP
           <div className="mt-8 grid items-start gap-10 lg:mt-12 lg:grid-cols-[1.1fr_.9fr] lg:gap-14">
             <div>
               <h1 className="text-[clamp(2.1rem,1.6rem+2vw,3.1rem)] leading-[1.1]">{content.h1}</h1>
+              {prices && <p className="mt-4 inline-flex rounded-lg bg-gold px-3 py-1.5 font-bold text-navy">From {sar(Math.min(...prices.map((p) => p.from)))} for the whole vehicle</p>}
               <div className="mt-5 max-w-xl space-y-4 text-lg leading-relaxed text-white/80">{content.intro.map((t) => <p key={t}>{t}</p>)}</div>
               <p className="mt-5 max-w-xl border-l-2 border-gold pl-4 text-[.95rem] text-white/80">Available on request and subject to driver and partner confirmation.</p>
               <div className="mt-8 flex flex-wrap gap-3"><ButtonLink href="/book-transport/">Request a quote</ButtonLink><WhatsAppButton /></div>
@@ -99,12 +102,31 @@ export function ContentPage({ path, content, opposite, children }: { path: PageP
         </div>
       </section>
 
+      {prices && (
+        <section aria-labelledby="fares-h" className="border-b border-line bg-mist py-10 lg:py-12">
+          <div className="shell">
+            <h2 id="fares-h" className="text-2xl">{getPage(path).label}: fares</h2>
+            <p className="mt-2 max-w-3xl">Starting one-way fares for the whole vehicle, not per person. Your exact fare depends on the pickup and drop-off addresses, date and any extras, and is confirmed before you book.</p>
+            <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {prices.map((f) => (
+                <li key={f.vehicle} className="rounded-xl border border-line bg-white p-5">
+                  <p className="font-bold text-navy">{f.vehicle}</p>
+                  <p className="text-sm text-muted">{f.example}</p>
+                  <p className="mt-3 text-sm text-muted">From</p>
+                  <p className="text-2xl font-bold text-navy">{sar(f.from)}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
       {route && (
         <section aria-labelledby="facts-h" className="border-b border-line py-10 lg:py-12">
           <div className="shell">
             <h2 id="facts-h" className="text-2xl">{getPage(path).label}: quick facts</h2>
             <dl className="mt-6 grid gap-x-10 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
-              {quickFacts(route).map(([k, v]) => (
+              {quickFacts(route, prices).map(([k, v]) => (
                 <div key={k} className="border-l-2 border-gold pl-4">
                   <dt className="text-sm font-semibold text-muted">{k}</dt>
                   <dd className="mt-1 font-medium text-navy">{v}</dd>
@@ -163,7 +185,7 @@ export function ContentPage({ path, content, opposite, children }: { path: PageP
           <div className="flex flex-wrap gap-3"><ButtonLink href="/book-transport/">Request a quote</ButtonLink><WhatsAppButton /></div>
         </div>
       </section>
-      <JsonLd data={serviceLd(path, content)} />
+      <JsonLd data={serviceLd(path, content, prices)} />
     </>
   );
 }

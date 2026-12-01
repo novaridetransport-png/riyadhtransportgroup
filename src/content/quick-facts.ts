@@ -1,4 +1,5 @@
 import type { RouteInfo } from "@/config/urls";
+import { sar, type Fare } from "./prices";
 
 /**
  * Short, checkable answers shown at the top of every route page.
@@ -36,7 +37,7 @@ const between: Record<string, { road: string; rail?: string }> = {
 
 const pairKey = (a: string, b: string) => [`${a}-${b}`, `${b}-${a}`].find((k) => k in between);
 
-export function quickFacts(route: RouteInfo): [string, string][] {
+export function quickFacts(route: RouteInfo, prices?: Fare[]): [string, string][] {
   const far = route.direction === "outbound" ? route.destination : route.origin;
   const key = route.direction === "between" ? pairKey(route.origin, route.destination) : null;
   const info = key ? between[key] : corridor[far];
@@ -45,6 +46,7 @@ export function quickFacts(route: RouteInfo): [string, string][] {
   const holy = [route.origin, route.destination].includes("Makkah");
 
   const facts: [string, string][] = [["Service", "Private car for your party only, door to door"]];
+  if (prices?.length) facts.push(["Fares", `From ${sar(Math.min(...prices.map((p) => p.from)))} one-way for the whole vehicle`]);
   if (info) facts.push([crossesBorder ? "Border crossing" : "Road", info.road]);
   if (info?.rail) facts.push(["Rail alternative", info.rail]);
   if (crossesBorder) facts.push(["Documents", route.toCountry === "Saudi Arabia" ? "Valid travel documents and Saudi entry permission; check Absher Travel for Visitors" : "Valid travel documents and entry permission for every passenger"]);

@@ -41,7 +41,7 @@ export const homeServiceLd = {
 };
 
 /** Service markup for a route, airport or service page. */
-export function serviceLd(path: PagePath, content: { h1: string; description: string }) {
+export function serviceLd(path: PagePath, content: { h1: string; description: string }, prices?: { vehicle: string; from: number }[]) {
   const { route, label } = getPage(path);
   return {
     "@context": "https://schema.org",
@@ -52,6 +52,9 @@ export function serviceLd(path: PagePath, content: { h1: string; description: st
     serviceType: route ? `Private transfer, ${label}` : label,
     url: abs(path),
     provider: { "@id": abs("/#organization") },
+    ...(prices?.length && {
+      offers: prices.map((p) => ({ "@type": "Offer", name: p.vehicle, price: p.from, priceCurrency: "SAR", priceSpecification: { "@type": "PriceSpecification", minPrice: p.from, priceCurrency: "SAR" } })),
+    }),
     ...(route && { areaServed: [route.origin, route.destination].map((name) => ({ "@type": name === "Bahrain" || name === "Kuwait" ? "Country" : "Place", name })) }),
   };
 }

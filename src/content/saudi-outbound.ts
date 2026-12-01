@@ -2,8 +2,8 @@ import { list, note, points, prose, steps, vehicleOptions, type RouteContent } f
 
 export const saudiOutbound = {
   "/saudi-arabia/riyadh-to-dammam/": {
-    title: "Riyadh to Dammam Private Transfer | Door to Door",
-    description: "Private car from Riyadh to any address in Dammam, its port or industrial areas. No terminals, no shared seats. Send your details for a quote.",
+    title: "Riyadh to Dammam Private Car from SAR 500 | Door to Door",
+    description: "Private car from Riyadh to Dammam from SAR 500 (sedan), SUV or Staria van SAR 700, GMC SAR 1,000. Whole vehicle, door to door. Call or WhatsApp +966 57 420 5462.",
     h1: "Riyadh to Dammam private transfer",
     intro: [
       "Dammam is the working capital of the Eastern Province, and most trips there are for a reason: a site visit, a shipment at the port, a family home, a flight out of King Fahd International.",
@@ -26,6 +26,12 @@ export const saudiOutbound = {
         gmc: "Executives who want to work or rest on the way.",
         van: "A project crew or a family with full-size suitcases.",
       }),
+      points("Car, train, bus or flight?", [
+        ["Private car", "Door to door, on your schedule, with all your luggage. The fare is for the whole vehicle, so it gets better value the more people travel."],
+        ["Train", "Passenger trains run between Riyadh and Dammam. A good choice if both ends are near the stations and your bags are light."],
+        ["Bus", "Intercity coaches run on this route. Usually the cheapest seat, with fixed departure times and stations at both ends."],
+        ["Flight", "The flying time is short, but airport travel, check-in and the drive from King Fahd International, well outside Dammam, all add up."],
+      ]),
       list("Useful to know before you book", [
         "Give a fixed arrival time if you have a meeting, so the pickup can be planned backwards from it.",
         "Mention a same-day return at the start. Waiting time affects the fare.",
