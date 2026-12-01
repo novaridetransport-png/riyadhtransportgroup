@@ -2,8 +2,8 @@ import { list, note, points, prose, steps, vehicleOptions, type RouteContent } f
 
 export const saudiReturn = {
   "/saudi-arabia/dammam-to-riyadh/": {
-    title: "Dammam to Riyadh Private Car | Request a Quote",
-    description: "Private car from Dammam to Riyadh, collected from an agreed address. Direct to your address. Get a quote.",
+    title: "Dammam to Riyadh Private Car from SAR 500 | About 4 Hours",
+    description: "Private car from Dammam to Riyadh: sedan from SAR 500, SUV or Staria van SAR 700, GMC SAR 1,000. About 400 km, around 4 hours. Call or WhatsApp +966 57 420 5462.",
     h1: "Dammam to Riyadh by private car",
     intro: [
       "Finishing a shift at an industrial site, or taking the family to the capital for a hospital visit: the start point sets the plan.",

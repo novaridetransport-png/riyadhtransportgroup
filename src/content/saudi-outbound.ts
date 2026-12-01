@@ -3,7 +3,7 @@ import { list, note, points, prose, steps, vehicleOptions, type RouteContent } f
 export const saudiOutbound = {
   "/saudi-arabia/riyadh-to-dammam/": {
     title: "Riyadh to Dammam Private Car from SAR 500 | Door to Door",
-    description: "Private car from Riyadh to Dammam from SAR 500 (sedan), SUV or Staria van SAR 700, GMC SAR 1,000. Whole vehicle, door to door. Call or WhatsApp +966 57 420 5462.",
+    description: "Private car from Riyadh to Dammam: sedan from SAR 500, SUV or Staria van SAR 700, GMC SAR 1,000. About 400 km, around 4 hours. Call or WhatsApp +966 57 420 5462.",
     h1: "Riyadh to Dammam private transfer",
     intro: [
       "Dammam is the working capital of the Eastern Province, and most trips there are for a reason: a site visit, a shipment at the port, a family home, a flight out of King Fahd International.",
@@ -12,7 +12,7 @@ export const saudiOutbound = {
     opposite: "Coming back to the capital?",
     blocks: [
       prose("The road east",
-        "Riyadh and Dammam are joined by the Riyadh–Dammam Expressway, part of Highway 40. It is a direct motorway drive across open desert, with no mountain section and no border.",
+        "Riyadh and Dammam are joined by the Riyadh–Dammam Expressway, part of Highway 40: about 400 km, usually around 4 hours. It is a direct motorway drive across open desert, with no mountain section and no border.",
         "What changes the length of the trip is the ends, not the middle. A pickup in north-east Riyadh reaches the expressway quickly; one in the south or west has the city to cross first. Leaving outside the morning and evening peaks helps."),
       points("Where in Dammam", [
         ["City districts and the corniche", "Homes, hotels and offices across Dammam. Send a map pin, as many villa addresses are hard to find by name."],
