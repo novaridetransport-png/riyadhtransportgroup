@@ -3,6 +3,10 @@ import type { PagePath } from "@/config/urls";
 /** One vehicle option and its lowest one-way fare in SAR. */
 export interface Fare { vehicle: string; example: string; from: number }
 
+/** Owner confirmed 2 December 2026. */
+export const included = "Fuel, road tolls and the driver are included.";
+export const seatsFor: Record<string, string> = { Sedan: "Up to 4 passengers", "Mid-size SUV": "Up to 6 passengers", Van: "Up to 7 passengers", "GMC SUV": "Up to 6 passengers" };
+
 /**
  * Starting fares confirmed by the owner. Add a route only when the owner gives its prices.
  * Riyadh to Dammam confirmed 1 December 2026, the same both ways. Khobar is SAR 50 more per vehicle, both ways.

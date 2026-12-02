@@ -29,6 +29,7 @@ export const faqGroups: FaqGroup[] = [
     title: "Vehicles, passengers and luggage",
     items: [
       ["Which vehicle category should I choose?", "Start with how many people and bags are travelling, then the distance. If you are unsure, choose “Help me choose” in the form and describe your luggage."],
+      ["How many people fit in each vehicle?", "A sedan takes up to 4 passengers, an SUV or GMC up to 6, and a Hyundai Staria van up to 7. Tell us your luggage too, so there is room for it."],
       ["How many bags can I bring?", "It depends on the vehicle available for your date. Count large and small bags, and mention pushchairs, wheelchairs or bulky items."],
       ["Can I ask for a particular car model?", "You choose a category. A specific model is only guaranteed if it is confirmed in writing with your fare."],
       ["Are child seats available?", "They can be requested and are subject to confirmation. Give each child's age. If a seat is not confirmed, please bring your own."],
@@ -56,7 +57,7 @@ export const faqGroups: FaqGroup[] = [
   {
     title: "Fares, payment and documents",
     items: [
-      ["How is the fare worked out?", "It depends on the exact pickup and drop-off, the vehicle category, the date and anything extra such as waiting, stops or a return. There is no single price per city."],
+      ["How is the fare worked out?", "It depends on the exact pickup and drop-off, the vehicle category, the date and anything extra such as waiting, stops or a return. Fuel, road tolls and the driver are always included."],
       ["When and how do I pay?", "After the journey, to the driver, by cash, bank transfer, card (including Mada and Apple Pay) or STC Pay. The available method is confirmed with your fare. Sending a request costs nothing."],
       ["Can I get a quotation, invoice or receipt?", "Yes. Ask for a quotation before you decide. Invoices and receipts can be emailed to you as PDF files."],
       ["Can I change or cancel?", "Cancellation is free until 24 hours before pickup. Later cancellations and no-shows may be charged, as stated in your quotation. Changes depend on availability and may change the fare."],

@@ -34,7 +34,7 @@ export const internationalReturn = {
       steps("Arrange the pickup",
         ["Share your Bahrain location", "Hotel or private address."],
         ["State your status", "Nationality, and visa or residency."],
-        ["Review the fare", "With tolls and waiting explained."],
+        ["Review the fare", "Fuel and tolls included; waiting terms explained."],
         ["Meet the driver", "At the agreed entrance."]),
       note("Entry to Saudi Arabia", "Saudi officials decide on admission. A reserved car does not secure a visa or clearance."),
     ],
@@ -135,7 +135,7 @@ export const internationalReturn = {
       }),
       points("Before pickup day", [
         ["Building access", "Book a loading bay or service lift."],
-        ["Salik and tolls", "The quote states whether they are included."],
+        ["Salik and tolls", "Included in the fare."],
         ["Riyadh handover", "Check that your new building will be open on arrival."],
       ]),
       note("Saudi entry", "Permission rests with Saudi border officers. Have documents for each person, and keep plans flexible."),

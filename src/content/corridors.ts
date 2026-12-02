@@ -301,7 +301,7 @@ export const internationalCorridors = {
         ["King Fahd International Airport (DMM)", "Share your flight number, and make sure you can enter Bahrain after landing."],
       ]),
       prose("The crossing",
-        "The King Fahd Causeway Authority runs the causeway and its tolls, payable in cash, through the JESR app or other channels at the toll gates. Whether the toll is included is stated in your fare.",
+        "The King Fahd Causeway Authority runs the causeway and its tolls, payable in cash, through the JESR app or other channels at the toll gates. The toll is included in your fare.",
         "Thursday evenings and holidays are the busiest. Check the causeway's official channels for its status before you set off."),
       list("Documents for every passenger", [
         "Travel documents accepted by the Saudi and Bahraini authorities for your nationality",
@@ -320,7 +320,7 @@ export const internationalCorridors = {
     faqs: [
       ["Can I go straight to Bahrain International Airport?", "Yes, if you can enter Bahrain. Leave a generous margin for the causeway."],
       ["Can you collect me from Khobar instead of Dammam?", "Yes. Give the address; this page covers Dammam, Khobar and Dhahran."],
-      ["Is the toll included?", "It is stated with your fare."],
+      ["Is the toll included?", "Yes. Fuel, the causeway toll and the driver are all included in the fare."],
     ],
     links: [
       ["/international-transfers/riyadh-to-bahrain/", "Starting from Riyadh"],

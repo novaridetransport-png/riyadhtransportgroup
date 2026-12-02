@@ -93,8 +93,8 @@ export const landingPages = {
   },
 
   "/services/intercity-transfers/": {
-    title: "Intercity Transfers in Saudi Arabia | Riyadh Door to Door",
-    description: "How private intercity transfers from Riyadh work: what shapes the fare, how to choose a vehicle and when road beats rail or air.",
+    title: "Intercity Transfers in Saudi Arabia | Riyadh to Dammam from SAR 500",
+    description: "Private intercity transfers from Riyadh: Dammam from SAR 500, Khobar from SAR 550. Sedan up to 4, Staria up to 7 passengers. Fuel and tolls included. Call +966 57 420 5462.",
     h1: "Intercity transfers between Riyadh and Saudi cities",
     intro: [
       "An intercity transfer is a single private drive from an address in one city to an address in another.",

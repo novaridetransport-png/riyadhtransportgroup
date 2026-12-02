@@ -19,7 +19,7 @@ export const internationalOutbound = {
       ]),
       prose("What happens on the island",
         "Border formalities take place on the causeway. Follow the instructions of the causeway authority and border officers. You show your own documents and answer officials' questions yourself.",
-        "The causeway has a toll. Whether it is included will be stated in your quote."),
+        "The causeway has a toll, which is included in your fare along with fuel and the driver."),
       list("Documents to prepare", [
         "Travel documents accepted by the Saudi and Bahraini authorities for your nationality",
         "A Bahrain visa or eVisa, if your nationality requires one",
@@ -149,7 +149,7 @@ export const internationalOutbound = {
         ["Choose a style", "One day or two."],
         ["List passengers and bags", "Include boxes and prams."],
         ["Check eligibility", "Your documents, and the vehicle's permission to cross."],
-        ["Approve the fare", "With tolls, waiting and overnight terms made clear."]),
+        ["Approve the fare", "Fuel and tolls included; waiting and overnight terms made clear."]),
     ],
     faqs: [
       ["Can you guarantee an arrival time?", "No. Border processing and traffic are outside anyone's control. Keep the evening free."],
@@ -204,13 +204,13 @@ export const internationalOutbound = {
       steps("How to book",
         ["Choose the pickup", "Any Riyadh address, or several for a team."],
         ["Send the brief", "Destination gate, nationalities, dates and equipment."],
-        ["Compare the proposal", "Vehicle category, pace, and how tolls are treated."],
+        ["Compare the proposal", "Vehicle category and pace; fuel and tolls are included."],
         ["Confirm in writing", "Pickup details follow."]),
     ],
     faqs: [
       ["Is the route the same as to Dubai?", "The border and first UAE section are the same. Abu Dhabi is a shorter final leg, with no need to cross into Dubai."],
       ["Can we visit Qatar on the way?", "It is a separate border with its own entry rules. Ask for a multi-country plan well ahead."],
-      ["Are road tolls included?", "Abu Dhabi has toll gates in the city. Your quote will state how tolls are handled."],
+      ["Are road tolls included?", "Yes. Road tolls, including Abu Dhabi's city toll gates, are included in the fare."],
     ],
     links: [
       ["/international-transfers/riyadh-to-dubai/", "Travelling on to Dubai"],

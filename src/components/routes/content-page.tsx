@@ -8,7 +8,7 @@ import { WhatsAppButton } from "@/components/ui/whatsapp-button";
 import { placeSuggestions } from "@/config/routes";
 import { getPage, isPublished, linkFor, returnPath, type PagePath } from "@/config/urls";
 import { vehicles } from "@/config/vehicles";
-import { fares, sar } from "@/content/prices";
+import { fares, included, sar, seatsFor } from "@/content/prices";
 import { quickFacts } from "@/content/quick-facts";
 import type { Block, PageContent } from "@/content/types";
 import { JsonLd, serviceLd } from "@/lib/seo/jsonld";
@@ -106,12 +106,13 @@ export function ContentPage({ path, content, opposite, children }: { path: PageP
         <section aria-labelledby="fares-h" className="border-b border-line bg-mist py-10 lg:py-12">
           <div className="shell">
             <h2 id="fares-h" className="text-2xl">{getPage(path).label}: fares</h2>
-            <p className="mt-2 max-w-3xl">Starting one-way fares for the whole vehicle, not per person. Your exact fare depends on the pickup and drop-off addresses, date and any extras, and is confirmed before you book.</p>
+            <p className="mt-2 max-w-3xl">Starting one-way fares for the whole vehicle, not per person. {included} Your exact fare depends on the pickup and drop-off addresses, date and any extras, and is confirmed before you book.</p>
             <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {prices.map((f) => (
                 <li key={f.vehicle} className="rounded-xl border border-line bg-white p-5">
                   <p className="font-bold text-navy">{f.vehicle}</p>
                   <p className="text-sm text-muted">{f.example}</p>
+                  {seatsFor[f.vehicle] && <p className="mt-1 text-sm font-medium text-body">{seatsFor[f.vehicle]}</p>}
                   <p className="mt-3 text-sm text-muted">From</p>
                   <p className="text-2xl font-bold text-navy">{sar(f.from)}</p>
                 </li>
