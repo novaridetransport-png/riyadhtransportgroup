@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "check:links": "node scripts/check-links.mjs",
     "cf:preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
-    "build:next": "next build"
+    "build:next": "next build",
+    "check:browser": "node scripts/browser-check.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.9",
@@ -31,6 +32,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
+    "playwright-core": "^1.65.2",
     "tailwindcss": "4.3.3",
     "typescript": "^5",
     "wrangler": "^4.167.0"
