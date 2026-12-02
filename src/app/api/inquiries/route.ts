@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { formSubmissionsEnabled } from "@/config/flags";
-import { notifyNewInquiry } from "@/lib/email/notify";
+import { notifyNewInquiry, thankCustomer } from "@/lib/email/notify";
 import { withinInquiryLimit } from "@/lib/rate-limit";
 import { bookingFormSchema } from "@/lib/validation/booking";
 
@@ -52,7 +52,7 @@ export async function POST(request: Request) {
         continue;
       }
       const created = ((await res.json()) as unknown[]).length === 1; // empty when the id already existed
-      if (created || replyLost) await notifyNewInquiry(outer.data.id, b);
+      if (created || replyLost) await Promise.all([notifyNewInquiry(outer.data.id, b), thankCustomer(b)]);
       return reply(201);
     } catch (error) {
       replyLost = true;
