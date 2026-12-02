@@ -20,6 +20,8 @@ export interface PageContent {
   /** Contextual internal links; unpublished targets are dropped automatically */
   links: [path: PagePath, reason: string][];
   cta: { title: string; text: string };
+  /** Starting values for the booking form on this page */
+  prefill?: { pickup: string; destination: string };
 }
 export interface RouteContent extends PageContent {
   /** Sentence introducing the opposite-direction page */

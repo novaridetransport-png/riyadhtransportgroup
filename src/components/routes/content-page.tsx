@@ -97,7 +97,7 @@ export function ContentPage({ path, content, opposite, children }: { path: PageP
                 </p>
               )}
             </div>
-            <BookingForm places={placeSuggestions} vehicles={vehicles.map((v) => v.name)} pickup={route ? route.origin : ""} destination={route ? route.destination : ""} />
+            <BookingForm places={placeSuggestions} vehicles={vehicles.map((v) => v.name)} pickup={route ? route.origin : (content.prefill?.pickup ?? "")} destination={route ? route.destination : (content.prefill?.destination ?? "")} />
           </div>
         </div>
       </section>

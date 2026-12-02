@@ -21,6 +21,13 @@ export const fares: Partial<Record<PagePath, Fare[]>> = {
   "/saudi-arabia/dammam-to-riyadh/": riyadhDammam,
   "/saudi-arabia/riyadh-to-khobar/": riyadhKhobar,
   "/saudi-arabia/khobar-to-riyadh/": riyadhKhobar,
+  // Airport to any Riyadh address; owner confirmed 2 December 2026.
+  "/services/airport-transfers/riyadh-airport/": [
+    { vehicle: "Sedan", example: "Standard sedan", from: 200 },
+    { vehicle: "Mid-size SUV", example: "Mid-size SUV", from: 250 },
+    { vehicle: "Van", example: "Hyundai Staria", from: 250 },
+    { vehicle: "GMC SUV", example: "GMC full-size SUV", from: 350 },
+  ],
 };
 
 export const sar = (n: number) => `SAR ${n.toLocaleString("en-US")}`;

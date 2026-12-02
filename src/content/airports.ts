@@ -10,42 +10,59 @@ const meeting = points("How an arrival pickup works", [
 
 export const airportPages = {
   "/services/airport-transfers/riyadh-airport/": {
-    title: "Riyadh Airport Transfers (RUH) | Private Pickup & Drop-off",
-    description: "Private car between King Khalid International Airport and any Riyadh address, or straight on to another city. Send your flight for a quote.",
+    title: "Riyadh Airport Transfer (RUH) from SAR 200 | 24/7 Meet & Greet",
+    description: "Private car from King Khalid International Airport to any Riyadh address from SAR 200. Meet and greet with a name board, 60 minutes free waiting, 24/7. WhatsApp +966 57 420 5462.",
     h1: "Riyadh airport transfers",
     intro: [
-      "King Khalid International (RUH) sits to the north of the city. From there you can be taken to any address in Riyadh, or straight on to Qassim, the Eastern Province or further.",
-      "Send your flight and destination, and we reply with a vehicle and fare.",
+      "A private car from King Khalid International (RUH) to your hotel, home or office anywhere in Riyadh, or straight on to another city.",
+      "Your driver waits at arrivals with your name on a board, watches your flight, and gives you 60 minutes after landing at no charge. Available 24 hours a day.",
     ],
     blocks: [
-      meeting,
+      points("What is included", [
+        ["Meet and greet", "Your driver waits in the arrivals area with a board showing your name."],
+        ["60 minutes free waiting", "Counted from when your flight lands, to allow for immigration and baggage."],
+        ["Flight monitoring", "Send your flight number and the pickup moves with your actual landing time if the flight is early or late."],
+        ["24 hours a day", "Late-night and early-morning flights included."],
+        ["Fixed fare", "Agreed before you travel, for the whole vehicle, not per person."],
+        ["Pay after the ride", "To the driver, by cash, bank transfer, card or STC Pay."],
+      ]),
       points("Where you can go from the airport", [
-        ["Anywhere in Riyadh", "Homes, hotels, offices, the Diplomatic Quarter or KAFD."],
+        ["Anywhere in Riyadh", "Homes, hotels, offices, the Diplomatic Quarter, KAFD or Diriyah. The airport lies about 35 km north of the city centre."],
         ["Straight on to another city", "Qassim, Dammam, Khobar and other routes, without changing cars."],
         ["Across a border", "Bahrain, Qatar, the UAE, Kuwait and Oman, if every passenger can enter."],
       ]),
-      steps("Departures",
+      steps("How to book",
+        ["Send your flight", "Flight number, date, passengers and checked bags."],
+        ["Give the address", "Your hotel, home or office, or the city you are going to."],
+        ["Receive the fare", "Confirmed before you travel."],
+        ["Meet your driver", "At arrivals, look for your name on the board."]),
+      steps("Departures to the airport",
         ["Give your check-in deadline", "And the airline and terminal on your booking."],
         ["Allow for Riyadh traffic", "Weekday rush hours can add a lot of time."],
         ["Agree the pickup", "Address and time, confirmed in advance."]),
-      vehicleOptions("Choosing a vehicle", "Airport trips are about luggage.", {
+      vehicleOptions("Choosing a vehicle", "Airport trips are about luggage: count every checked bag.", {
         sedan: "One or two travellers.",
         suv: "Families with checked bags.",
+        van: "A Hyundai Staria for groups and plenty of luggage.",
         gmc: "Executives and visiting guests.",
-        van: "Groups and crews.",
       }),
     ],
     faqs: [
+      ["How much is a private car from Riyadh Airport to the city?", "From SAR 200 for a sedan, SAR 250 for a mid-size SUV or Hyundai Staria van, and SAR 350 for a GMC SUV, for the whole vehicle to an address in Riyadh. The fare is confirmed before you travel."],
+      ["How far is the airport from central Riyadh?", "King Khalid International is about 35 km north of the city centre. The drive time depends on your district and the traffic."],
+      ["Will the driver wait if my flight is late?", "Yes. Send your flight number: the driver follows your actual landing time, and the first 60 minutes after landing are free."],
+      ["Where do I meet the driver?", "In the arrivals area. The driver holds a board with your name, and you can message them on WhatsApp once you have your bags."],
+      ["Do you pick up at night?", "Yes, 24 hours a day, including late-night and early-morning flights."],
+      ["Is a pre-booked car better than a ride-hailing app?", "For one person with a small bag, an app can be fine. A pre-booked car suits families, heavy luggage, late-night arrivals and anyone who wants a fixed fare and a driver waiting at arrivals."],
       ["Can I go from the airport straight to another city?", "Yes. Give the final address; it is quoted as one journey."],
-      ["Which terminal?", "Use the terminal on your latest airline booking, and send it with your request."],
-      ["What if I land late at night?", "Send the flight details; night arrivals are arranged subject to driver availability."],
     ],
     links: [
       ["/saudi-arabia/riyadh-to-qassim/", "Riyadh to Qassim"],
       ["/saudi-arabia/riyadh-to-dammam/", "Riyadh to Dammam"],
       ["/international-transfers/riyadh-to-bahrain/", "Riyadh to Bahrain"],
     ],
-    cta: { title: "Landing in Riyadh?", text: "Send your flight and address for a fare." },
+    cta: { title: "Landing in Riyadh?", text: "Send your flight number and address. We reply with a fixed fare." },
+    prefill: { pickup: "King Khalid International Airport (RUH)", destination: "Riyadh" },
   },
 
   "/services/airport-transfers/jeddah-airport/": {
