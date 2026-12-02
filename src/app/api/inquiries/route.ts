@@ -52,7 +52,7 @@ export async function POST(request: Request) {
         continue;
       }
       const created = ((await res.json()) as unknown[]).length === 1; // empty when the id already existed
-      if (created || replyLost) await notifyNewInquiry({ id: outer.data.id, pickup: b.pickup, destination: b.destination, date: b.date, time: b.time });
+      if (created || replyLost) await notifyNewInquiry(outer.data.id, b);
       return reply(201);
     } catch (error) {
       replyLost = true;
