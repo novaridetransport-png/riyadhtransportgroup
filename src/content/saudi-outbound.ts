@@ -256,8 +256,8 @@ export const saudiOutbound = {
   },
 
   "/saudi-arabia/riyadh-to-jeddah/": {
-    title: "Riyadh to Jeddah by Private Car | Cross-Kingdom Transfer",
-    description: "Cross the Kingdom from Riyadh to Jeddah in a private car with space for luggage and stops on your terms. Ask for a route and fare.",
+    title: "Riyadh to Jeddah Private Car from SAR 1,200 | Door to Door",
+    description: "Private car from Riyadh to Jeddah: sedan from SAR 1,200, Staria SAR 1,500, GMC SAR 2,500. About 950 km. Fuel and tolls included. Call or WhatsApp +966 57 420 5462.",
     h1: "Riyadh to Jeddah by private car",
     intro: [
       "This is a full cross-country drive, from the Najd plateau to the Red Sea. Flying is quicker for one person with a small bag, and we would rather say so.",
@@ -293,6 +293,8 @@ export const saudiOutbound = {
         ["Set the pickup", "Early departures work best."]),
     ],
     faqs: [
+      ["How much is a private car from Riyadh to Jeddah?", "From SAR 1,200 for a sedan with up to 4 passengers, SAR 1,500 for a Hyundai Staria with up to 7, and SAR 2,500 for a GMC SUV with up to 6, for the whole vehicle, one way. Fuel, tolls and the driver are included."],
+      ["How long is the drive from Riyadh to Jeddah?", "About 950 km, usually around 9 to 10 hours of driving, plus stops. Many people break the journey in Taif."],
       ["Will we pass through Makkah?", "The route is confirmed before booking and must comply with Saudi access rules. A Makkah stop is only for eligible passengers, subject to current regulations and seasonal restrictions."],
       ["Which Jeddah areas can be reached?", "Give any address: Obhur in the north, Al Balad, the corniche or southern districts. The city is long, so the area affects the final part of the drive."],
       ["Can I send luggage without travelling?", "This is a passenger service. Please use a courier or moving company for unaccompanied goods."],
@@ -306,8 +308,8 @@ export const saudiOutbound = {
   },
 
   "/saudi-arabia/riyadh-to-makkah/": {
-    title: "Riyadh to Makkah (Mecca) Private Transfer for Umrah",
-    description: "Private transfer from Riyadh to Makkah for Umrah and family visits, for eligible passengers, subject to current Saudi regulations and driver and partner confirmation.",
+    title: "Riyadh to Makkah (Mecca) Private Car from SAR 1,200 | Umrah",
+    description: "Private car from Riyadh to Makkah for Umrah: sedan from SAR 1,200, Staria SAR 1,500, GMC SAR 2,500. About 870 km. Fuel and tolls included. For eligible passengers. +966 57 420 5462.",
     h1: "Riyadh to Makkah private transfer",
     intro: [
       "Many people travel to Makkah for Umrah. Arriving rested matters, and so does knowing in advance how close to a hotel a vehicle may stop.",
@@ -339,6 +341,8 @@ export const saudiOutbound = {
         ["Set out", "Timed around prayer and rest where possible."]),
     ],
     faqs: [
+      ["How much is a private car from Riyadh to Makkah?", "From SAR 1,200 for a sedan with up to 4 passengers, SAR 1,500 for a Hyundai Staria with up to 7, and SAR 2,500 for a GMC SUV with up to 6, for the whole vehicle, one way. Fuel, tolls and the driver are included."],
+      ["How long is the drive from Riyadh to Makkah?", "About 870 km, usually around 8½ to 9 hours of driving, plus time for rest, prayer and any Miqat stop."],
       ["Can the car reach the hotel entrance?", "It depends on the hotel and crowd controls at that hour. Drop-off depends on access rules at the time and is not guaranteed."],
       ["Do you provide Hajj or Umrah permits?", "No. Permits and packages must be arranged through official channels. We only coordinate transport."],
       ["Can we continue to Madinah afterwards?", "You can ask for it as an additional leg. Available on request and subject to driver and partner confirmation."],
@@ -352,8 +356,8 @@ export const saudiOutbound = {
   },
 
   "/saudi-arabia/riyadh-to-madinah/": {
-    title: "Riyadh to Madinah (Medina) Private Transfer",
-    description: "Private long-distance transfer from Riyadh to Madinah through Qassim, with stops and drop-off subject to access rules and confirmation.",
+    title: "Riyadh to Madinah (Medina) Private Car from SAR 1,200",
+    description: "Private car from Riyadh to Madinah via Qassim: sedan from SAR 1,200, Staria SAR 1,500, GMC SAR 2,500. Fuel and tolls included. Call or WhatsApp +966 57 420 5462.",
     h1: "Riyadh to Madinah private transfer",
     intro: [
       "The road to Madinah goes north-west first, through Qassim, then west across a long and quiet stretch of the Kingdom.",
@@ -394,6 +398,7 @@ export const saudiOutbound = {
         ["Agree the pickup", "Once you are satisfied with the plan."]),
     ],
     faqs: [
+      ["How much is a private car from Riyadh to Madinah?", "From SAR 1,200 for a sedan with up to 4 passengers, SAR 1,500 for a Hyundai Staria with up to 7, and SAR 2,500 for a GMC SUV with up to 6, for the whole vehicle, one way. Fuel, tolls and the driver are included."],
       ["Is there a direct train from Riyadh?", "No. The Haramain line connects Madinah with Makkah and Jeddah but not with Riyadh. The options are to fly or go by road."],
       ["Where can I check Ihram and Miqat rules?", "Follow the Ministry of Hajj and Umrah at haj.gov.sa."],
       ["Can we stay the night on the way?", "Overnight journeys: available on request and subject to driver and partner confirmation. Accommodation is arranged by you."],
