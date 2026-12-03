@@ -112,7 +112,7 @@ export const saudiOutbound = {
 
   "/saudi-arabia/riyadh-to-qassim/": {
     title: "Riyadh to Qassim Private Car from SAR 500 | Any Town",
-    description: "Private car from Riyadh to any town in Al Qassim from SAR 500 (sedan, up to 4 passengers). About 3½ to 4 hours. Fuel and tolls included. Call or WhatsApp +966 57 420 5462.",
+    description: "Private car from Riyadh to any town in Al Qassim: sedan from SAR 500, GMC SUV SAR 1,200. About 3½ to 4 hours. Fuel and tolls included. Call or WhatsApp +966 57 420 5462.",
     h1: "Riyadh to Qassim private transfer",
     intro: [
       "Qassim is a region rather than one address. Buraydah is its capital, Unaizah its neighbour, and around them are Ar Rass, Al Bukayriyah, Al Badai, Al Mithnab and dozens of farming communities.",
@@ -148,7 +148,7 @@ export const saudiOutbound = {
         ["Travel directly", "One car, start to finish."]),
     ],
     faqs: [
-      ["How much is a private car from Riyadh to Qassim?", "From SAR 500 for a sedan with up to 4 passengers, for the whole vehicle, one way. Fuel, tolls and the driver are included. Larger vehicles are quoted on request."],
+      ["How much is a private car from Riyadh to Qassim?", "From SAR 500 for a sedan with up to 4 passengers, or SAR 1,200 for a GMC SUV with up to 6, for the whole vehicle, one way. Fuel, tolls and the driver are included."],
       ["How long is the drive from Riyadh to Qassim?", "About 320 to 350 km to Buraydah, usually around 3½ to 4 hours. Towns further west or south take longer."],
       ["Should I use this page or the Buraydah page?", "If your address is in Buraydah or Unaizah, use those pages. Use this one for any other town, or if you are visiting several."],
       ["Is there a train to Qassim?", "Yes. The passenger line north from Riyadh has a Qassim stop. It suits people whose hosts can collect them; a private car suits those who need to reach a particular town or farm."],

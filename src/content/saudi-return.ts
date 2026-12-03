@@ -93,8 +93,8 @@ export const saudiReturn = {
   },
 
   "/saudi-arabia/qassim-to-riyadh/": {
-    title: "Qassim to Riyadh Transfer | Ar Rass, Bukayriyah & More",
-    description: "Private transfers from towns throughout Qassim to Riyadh hospitals, universities, offices and airport. Collected from your home.",
+    title: "Qassim to Riyadh Private Car from SAR 500 | Any Town",
+    description: "Private car from any town in Al Qassim to Riyadh: sedan from SAR 500, GMC SUV SAR 1,200. About 3½ to 4 hours. Fuel and tolls included. Call or WhatsApp +966 57 420 5462.",
     h1: "From anywhere in Qassim to Riyadh",
     intro: [
       "Specialist hospital appointments, embassy visits, university terms and international flights all draw people from Qassim's smaller towns to the capital.",
@@ -129,6 +129,8 @@ export const saudiReturn = {
         ["Receive a fare", "Covering the full route."]),
     ],
     faqs: [
+      ["How much is a private car from Qassim to Riyadh?", "From SAR 500 for a sedan with up to 4 passengers, or SAR 1,200 for a GMC SUV with up to 6, for the whole vehicle, one way. Fuel, tolls and the driver are included."],
+      ["How long is the drive from Qassim to Riyadh?", "About 320 to 350 km from Buraydah, usually around 3½ to 4 hours. Towns further west or south take longer."],
       ["Can you come to a farm outside town?", "Send a pin. Available on request and subject to driver and partner confirmation."],
       ["Will the driver help an older passenger?", "Tell us what help is needed. Drivers are not medical staff, so a relative should accompany anyone who needs care."],
       ["What if an appointment runs over?", "Share an upper limit when booking. Extra waiting may change the fare, on the terms in your quote."],
@@ -230,7 +232,7 @@ export const saudiReturn = {
       ["/saudi-arabia/qassim-to-riyadh/", "Departures from elsewhere in Qassim"],
       ["/services/airport-transfers/", "Connecting with a flight"],
     ],
-    cta: { title: "Book your seat home, and the whole car", text: "Give us the Unaizah pin, the hour and the luggage." },
+    cta: { title: "Book a private car home", text: "Give us the Unaizah pin, the hour and the luggage." },
   },
 
   "/saudi-arabia/jeddah-to-riyadh/": {

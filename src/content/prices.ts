@@ -18,6 +18,11 @@ const riyadhDammam: Fare[] = [
     { vehicle: "GMC SUV", example: "GMC full-size SUV", from: 1000 },
 ];
 
+const riyadhQassim: Fare[] = [
+  { vehicle: "Sedan", example: "Standard sedan", from: 500 },
+  { vehicle: "GMC SUV", example: "GMC full-size SUV", from: 1200 },
+];
+
 const riyadhKhobar: Fare[] = riyadhDammam.map((f) => ({ ...f, from: f.from + 50 }));
 
 export const fares: Partial<Record<PagePath, Fare[]>> = {
@@ -25,8 +30,9 @@ export const fares: Partial<Record<PagePath, Fare[]>> = {
   "/saudi-arabia/dammam-to-riyadh/": riyadhDammam,
   "/saudi-arabia/riyadh-to-khobar/": riyadhKhobar,
   "/saudi-arabia/khobar-to-riyadh/": riyadhKhobar,
-  // Owner confirmed 3 December 2026; sedan only so far.
-  "/saudi-arabia/riyadh-to-qassim/": [{ vehicle: "Sedan", example: "Standard sedan", from: 500 }],
+  // Owner confirmed 3 December 2026, both ways: sedan and GMC (large SUV).
+  "/saudi-arabia/riyadh-to-qassim/": riyadhQassim,
+  "/saudi-arabia/qassim-to-riyadh/": riyadhQassim,
   // Airport to any Riyadh address; owner confirmed 2 December 2026.
   "/services/airport-transfers/riyadh-airport/": [
     { vehicle: "Sedan", example: "Standard sedan", from: 200 },
